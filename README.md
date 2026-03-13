@@ -1,8 +1,8 @@
-API + PostgreSQL + Nginx with Docker Compose
+# API + PostgreSQL + Nginx with Docker Compose
 
 A fully containerized stack with a reverse proxy, persistent database, and a Python API.
 
-Architecture
+## Architecture
 
 User → Nginx (port 80) → Flask API (port 5000) → PostgreSQL
 
@@ -12,28 +12,28 @@ API: Flask application connecting to the database via environment variables
 
 PostgreSQL: Data persisted using a Docker volume
 
-How to run locally
+## How to run locally
 
-Clone the repository
+# 1. Clone the repository
 
 git clone https://github.com/your-username/your-repo.git
 
 cd your-repo
 
-Create the environment variables file
+# 2. Create the environment variables file
 
 cp .env.example .env
 
-Edit the .env file with your credentials.
+# Edit the .env file with your credentials.
 
-Start the environment
+# 3. Start the environment
 
 docker compose up --build
 
 Access the application at:
 http://localhost
 
-Environment Variables
+## Environment Variables
 
 Create a .env file based on .env.example.
 
@@ -43,7 +43,7 @@ POSTGRES_DB — Database name
 POSTGRES_USER — Database user
 POSTGRES_PASSWORD — Database password
 
-Technical Decisions
+## Technical Decisions
 
 Nginx in front: The API is not exposed directly. Any new ports or services must go through the proxy.
 
@@ -51,7 +51,7 @@ Named volume: PostgreSQL data survives container lifecycle changes.
 
 env_file: Credentials are kept outside the source code.
 
-Step 3 — Create the .env.example
+## Step 3 — Create the .env.example
 
 This file goes to GitHub — it is the template without real values.
 
