@@ -1,0 +1,15 @@
+# Variaveis de ambiente
+.env
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Docker
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
