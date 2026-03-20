@@ -16,7 +16,7 @@ PostgreSQL: Data persisted using a Docker volume
 
 # 1. Clone the repository
 
-git clone https://github.com/your-username/your-repo.git
+git clone https://github.com/daniel-cloud-dev/docker-compose-api
 
 cd your-repo
 
